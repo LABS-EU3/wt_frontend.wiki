@@ -10,8 +10,9 @@ Branches being created should have the following format:
 
 The story type indicates the context of the branch and should be written in full and with lowercase letters:
 
-feature
-chore
-bug
-release
+`feature`
+`chore`
+`bug`
+`release`
+
 The story description is a summary about the purpose of the branch. It is delimited with a hyphen (-). For example, `travis-ci-setup`
